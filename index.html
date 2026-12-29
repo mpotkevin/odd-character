@@ -95,7 +95,7 @@ h1 svg{width:min(700px,100%);max-height:34vh;overflow:visible}
 .paused .move>span{animation-play-state:paused}
 .off{pointer-events:none}.off>span{opacity:.13}
 .z.no>span{animation:shake .4s}
-.z.hit>span::after{content:"";position:absolute;left:50%;top:50%;width:1.36em;height:1.36em;margin:-.68em;border:6px solid var(--red);border-radius:50%;box-shadow:0 0 0 4px #fffdf6,inset 0 0 0 3px #fffdf6;animation:ring .35s cubic-bezier(.3,1.5,.5,1)}
+.z.hit>span::after{content:"";box-sizing:border-box;position:absolute;left:50%;top:50%;width:1.36em;height:1.36em;margin:-.68em;border:6px solid var(--red);border-radius:50%;box-shadow:0 0 0 4px #fffdf6,inset 0 0 0 3px #fffdf6;animation:ring .35s cubic-bezier(.3,1.5,.5,1)}
 @keyframes pop{from{opacity:0;transform:scale(.3)}}
 @keyframes ring{from{transform:scale(.55);opacity:0}}
 @keyframes shake{25%{transform:translateX(-9%)}50%{transform:translateX(9%)}75%{transform:translateX(-5%)}}
